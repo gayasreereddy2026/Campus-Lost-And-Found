@@ -1,0 +1,534 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TrackIT - Sai University Campus Lost and Found Portal">
+    <title>TrackIT | Sai University</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <a href="index.html" class="brand">
+            <img src="images/saiulogo.png" alt="Sai University Logo">
+            <span>Track<span class="highlight">IT</span></span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="#items">Lost &amp; Found</a>
+            <a href="#locations">Campus Locations</a>
+            <a href="#about">About</a>
+            <a href="admin.html">Admin Portal</a>
+        </nav>
+
+        <div class="nav-buttons">
+    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch theme">
+        &#9788;
+    </button>
+
+    <a href="login.html" class="login-btn">Login</a>
+    <a href="register.html" class="register-btn">Register</a>
+</div>
+
+    </header>
+
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">SAI UNIVERSITY CAMPUS PORTAL</span>
+
+                <h1>
+                    Lost something?
+                    <br>
+                    <span class="highlight">Let's find it.</span>
+                </h1>
+
+                <p>
+                    Welcome to TrackIT, your campus lost and found
+                    platform. Report missing belongings, discover
+                    found items and help reunite students with
+                    their belongings.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="report-lost.html" class="primary-btn">
+                        Report Lost Item
+                    </a>
+
+                    <a href="report-found.html" class="secondary-btn">
+                        Report Found Item
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    A simple way to reconnect lost belongings
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="images/sai-campus.jpg" alt="Sai University Campus">
+
+                <div class="image-caption">
+                    <div>
+                        <strong>Sai University ,First international campus in india</strong>
+                        <small>Chennai, Tamil Nadu</small>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Quick Information -->
+        <section class="quick-stats">
+
+            <div class="stat-card">
+                <span class="stat-icon">⌕</span>
+                <div>
+                    <h3>Find Items</h3>
+                    <p>Search for missing belongings</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">⌖</span>
+                <div>
+                    <h3>Campus Locations</h3>
+                    <p>Explore different campus areas</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">✓</span>
+                <div>
+                    <h3>Reconnect</h3>
+                    <p>Help return items to their owners</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- How It Works -->
+        <section class="section" id="about">
+
+            <div class="section-heading">
+                <span class="eyebrow">HOW IT WORKS</span>
+                <h2>Three Simple Steps</h2>
+                <p>
+                    Follow these steps to report, search and
+                    recover your belongings.
+                </p>
+            </div>
+
+            <div class="features-grid">
+
+                <a href="report-lost.html" class="feature-card">
+
+                    <img src="images/report-item.jpg" alt="Report an item">
+
+                    <div class="feature-content">
+                        <span class="step-number">01</span>
+                        <h3>Report an Item</h3>
+                        <p>
+                            Submit details and a photograph of an item
+                            you lost or found.
+                        </p>
+                        <span class="feature-link">Report Now →</span>
+                    </div>
+
+                </a>
+
+                <a href="#items" class="feature-card">
+
+                    <img src="images/search-items.jpg" alt="Search items">
+
+                    <div class="feature-content">
+                        <span class="step-number">02</span>
+                        <h3>Search &amp; Connect</h3>
+                        <p>
+                            Explore reported items and contact
+                            the relevant person.
+                        </p>
+                        <span class="feature-link">Explore Items →</span>
+                    </div>
+
+                </a>
+
+                <a href="my-reports.html" class="feature-card">
+
+                    <img src="images/get-item-back.jpg" alt="Recover an item">
+
+                    <div class="feature-content">
+                        <span class="step-number">03</span>
+                        <h3>Get It Back</h3>
+                        <p>
+                            Verify ownership and update the item
+                            as returned.
+                        </p>
+                        <span class="feature-link">View My Reports →</span>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Lost and Found Items -->
+        <section class="section items-section" id="items">
+
+            <div class="section-heading">
+                <span class="eyebrow">CAMPUS DISCOVERIES</span>
+                <h2>Lost &amp; Found Items</h2>
+                <p>
+                    Search for belongings reported around
+                    Sai University.
+                </p>
+            </div>
+
+
+            <!-- Search and Filters -->
+            <div class="search-panel">
+
+                <div class="search-box">
+                    <span class="search-icon">⌕</span>
+
+                    <input
+                        type="search"
+                        id="itemSearch"
+                        placeholder="Search item name, category or location..."
+                        aria-label="Search lost and found items"
+                    >
+
+                    <button type="button" id="clearSearch" class="clear-btn">
+                        Clear
+                    </button>
+                </div>
+
+
+                <div class="filter-row">
+
+                    <label for="statusFilter">Status</label>
+
+                    <select id="statusFilter">
+                        <option value="all">All Items</option>
+                        <option value="lost">Lost Items</option>
+                        <option value="found">Found Items</option>
+                    </select>
+
+
+                    <label for="locationFilter">Location</label>
+
+                    <select id="locationFilter">
+                        <option value="all">All Locations</option>
+                        <option value="AB1">AB1</option>
+                        <option value="AB2">AB2</option>
+                        <option value="Mess">Mess</option>
+                        <option value="Cafeteria">Cafeteria</option>
+                        <option value="Sports Club">Sports Club</option>
+                    </select>
+
+                </div>
+
+                <p id="searchMessage" class="search-message">
+                    Showing sample items.
+                </p>
+
+            </div>
+
+
+            <!-- Item Cards -->
+            <div class="items-grid" id="itemsGrid">
+
+                <article class="item-card"
+                    data-status="lost"
+                    data-location="AB1"
+                    data-category="electronics">
+
+                    <img src="images/laptop.jpg" alt="Laptop charger">
+
+                    <div class="item-info">
+                        <span class="status lost">Lost</span>
+                        <h3>Dell Laptop Charger</h3>
+                        <p>Category: Electronics</p>
+                        <p>Location: AB1</p>
+                    </div>
+                </article>
+
+
+                <article class="item-card"
+                    data-status="found"
+                    data-location="AB2"
+                    data-category="accessories">
+
+                    <img src="images/glasses.jpg" alt="Eyeglasses">
+
+                    <div class="item-info">
+                        <span class="status found">Found</span>
+                        <h3>Eyeglasses</h3>
+                        <p>Category: Accessories</p>
+                        <p>Location: AB2</p>
+                    </div>
+                </article>
+
+
+                <article class="item-card"
+                    data-status="lost"
+                    data-location="Sports Club"
+                    data-category="electronics">
+
+                    <img src="images/mouse.jpg" alt="Wireless mouse">
+
+                    <div class="item-info">
+                        <span class="status lost">Lost</span>
+                        <h3>Wireless Mouse</h3>
+                        <p>Category: Electronics</p>
+                        <p>Location: Sports Club</p>
+                    </div>
+                </article>
+
+
+                <article class="item-card"
+                    data-status="found"
+                    data-location="Mess"
+                    data-category="personal items">
+
+                    <img src="images/bottle.jpg" alt="Water bottle">
+
+                    <div class="item-info">
+                        <span class="status found">Found</span>
+                        <h3>Water Bottle</h3>
+                        <p>Category: Personal Items</p>
+                        <p>Location: Mess</p>
+                    </div>
+                </article>
+
+
+                <article class="item-card"
+                    data-status="lost"
+                    data-location="AB2"
+                    data-category="documents">
+
+                    <img src="images/id-card.jpg" alt="Student ID card">
+
+                    <div class="item-info">
+                        <span class="status lost">Lost</span>
+                        <h3>Student ID Card</h3>
+                        <p>Category: Documents</p>
+                        <p>Location: AB2</p>
+                    </div>
+                </article>
+
+
+                <article class="item-card"
+                    data-status="found"
+                    data-location="Cafeteria"
+                    data-category="bags">
+
+                    <img src="images/backpack.jpg" alt="Backpack">
+
+                    <div class="item-info">
+                        <span class="status found">Found</span>
+                        <h3>Backpack</h3>
+                        <p>Category: Bags</p>
+                        <p>Location: Cafeteria</p>
+                    </div>
+                </article>
+
+
+                <article class="item-card"
+                    data-status="lost"
+                    data-location="AB1"
+                    data-category="electronics">
+
+                    <img src="images/earbuds.jpg" alt="Wireless earbuds">
+
+                    <div class="item-info">
+                        <span class="status lost">Lost</span>
+                        <h3>Wireless Earbuds</h3>
+                        <p>Category: Electronics</p>
+                        <p>Location: AB1</p>
+                    </div>
+                </article>
+
+
+                <article class="item-card"
+                    data-status="found"
+                    data-location="Sports Club"
+                    data-category="accessories">
+
+                    <img src="images/keys.jpg" alt="Keys and keychain">
+
+                    <div class="item-info">
+                        <span class="status found">Found</span>
+                        <h3>Keys &amp; Keychain</h3>
+                        <p>Category: Accessories</p>
+                        <p>Location: Sports Club</p>
+                    </div>
+                </article>
+
+
+                <article class="item-card"
+                    data-status="lost"
+                    data-location="Mess"
+                    data-category="personal items">
+
+                    <img src="images/umbrella.jpg" alt="Folding umbrella">
+
+                    <div class="item-info">
+                        <span class="status lost">Lost</span>
+                        <h3>Folding Umbrella</h3>
+                        <p>Category: Personal Items</p>
+                        <p>Location: Mess</p>
+                    </div>
+                </article>
+
+            </div>
+
+
+            <div id="noResults" class="no-results" hidden>
+                <h3>No matching items found</h3>
+                <p>Try another item name or campus location.</p>
+            </div>
+
+            <p class="sample-note">
+                These are sample display items. Actual reports
+                will be loaded from the database later.
+            </p>
+
+        </section>
+
+
+        <!-- Campus Locations -->
+        <section class="section locations-section" id="locations">
+
+            <div class="section-heading">
+                <span class="eyebrow">EXPLORE YOUR CAMPUS</span>
+                <h2>Campus Locations</h2>
+                <p>
+                    Select a location to see its photograph
+                    and reported lost and found items.
+                </p>
+            </div>
+
+
+            <div class="locations-grid">
+
+                <a href="location.html?place=AB1" class="location-card">
+                    <img src="images/ab1.jpg" alt="AB1 campus building">
+                    <div class="location-info">
+                        <h3>AB1</h3>
+                        <span>View Items →</span>
+                    </div>
+                </a>
+
+
+                <a href="location.html?place=AB2" class="location-card">
+                    <img src="images/ab2.jpg" alt="AB2 campus building">
+                    <div class="location-info">
+                        <h3>AB2</h3>
+                        <span>View Items →</span>
+                    </div>
+                </a>
+
+
+                <a href="location.html?place=Mess" class="location-card">
+                    <img src="images/mess.jpg" alt="University mess">
+                    <div class="location-info">
+                        <h3>Mess</h3>
+                        <span>View Items →</span>
+                    </div>
+                </a>
+
+
+                <a href="location.html?place=Classroom" class="location-card">
+                    <img src="images/classroom.jpg" alt="University classroom">
+                    <div class="location-info">
+                        <h3>Classroom</h3>
+                        <span>View Items →</span>
+                    </div>
+                </a>
+
+
+                <a href="location.html?place=Sports%20Club" class="location-card">
+                    <img src="images/sports-club.jpg" alt="University sports club">
+                    <div class="location-info">
+                        <h3>Sports Club</h3>
+                        <span>View Items →</span>
+                    </div>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Bottom Section -->
+        <section class="cta-section">
+
+            <div>
+                <span class="eyebrow">BE PART OF THE SOLUTION</span>
+                <h2>Found something on campus?</h2>
+                <p>
+                    Report it on TrackIT and help another student
+                    get their belongings back.
+                </p>
+            </div>
+
+            <a href="report-found.html" class="primary-btn">
+                Report Found Item →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    
+<footer class="footer">
+
+    <div class="footer-content">
+        <h2>Track<span class="highlight">IT</span></h2>
+
+        <p>
+            TrackIT is a campus lost and found platform that
+            helps students report missing belongings, find
+            recovered items and reconnect with their belongings.
+        </p>
+
+        <h3>Sai University, Chennai</h3>
+    </div>
+
+    <div class="author-box">
+        <span>DESIGNED & DEVELOPED BY</span>
+        <h3>GayasreeReddy Vaka</h3>
+        <p>Second Year CSE</p>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 TrackIT | Sai University-One Hub Road, Old Mahabalipuram Road (OMR), Paiyanur, near Chennai, Tamil Nadu</p>
+    </div>
+
+    </footer>
+
+<script src="js/theme.js"></script>
+
+</body>
+</html>
+
+

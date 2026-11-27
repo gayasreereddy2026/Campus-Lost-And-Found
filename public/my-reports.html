@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Reports | TrackIT</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <a href="index.html" class="brand">
+            <img src="images/saiulogo.png" alt="Sai University Logo">
+            <span>Track<span class="highlight">IT</span></span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="report-lost.html">Report Lost</a>
+            <a href="report-found.html">Report Found</a>
+        </nav>
+
+        <div class="nav-buttons">
+
+            <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch theme">
+                &#9788;
+            </button>
+
+            <a href="login.html" class="login-btn">Login</a>
+
+        </div>
+
+    </header>
+
+
+    <!-- My Reports -->
+    <main class="dashboard-container">
+
+        <section class="dashboard-welcome">
+
+            <span class="eyebrow">YOUR ACTIVITY</span>
+
+            <h1>My Reports</h1>
+
+            <p>
+                View the lost and found items you have reported.
+                Keep track of their current status.
+            </p>
+
+        </section>
+
+
+        <!-- Report Filters -->
+        <section class="dashboard-section">
+
+            <h2>Manage Your Reports</h2>
+
+            <div class="report-filters">
+
+                <button class="report-filter active" data-filter="All">
+                    All Reports
+                </button>
+
+                <button class="report-filter" data-filter="Lost">
+                    Lost Items
+                </button>
+
+                <button class="report-filter" data-filter="Found">
+                    Found Items
+                </button>
+
+            </div>
+
+
+            <!-- Reports List -->
+            <div id="myReportsList" class="my-reports-list">
+
+                <div class="empty-reports">
+                    <div class="action-icon">📋</div>
+
+                    <h3>No Reports Yet</h3>
+
+                    <p>
+                        You have not submitted any reports.
+                        Start by reporting a lost or found item.
+                    </p>
+
+                    <a href="report-lost.html" class="auth-submit">
+                        Report Lost Item
+                    </a>
+
+                    <a href="report-found.html" class="auth-submit">
+                        Report Found Item
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="auth-footer">
+
+        <p>TrackIT | Sai University, Chennai</p>
+
+        <p>© 2026 TrackIT</p>
+
+    </footer>
+
+
+    <script src="js/my-reports.js"></script>
+    <script src="js/theme.js"></script>
+
+</body>
+
+</html>

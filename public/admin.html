@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Portal | TrackIT</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <a href="index.html" class="brand">
+            <img src="images/saiulogo.png" alt="Sai University Logo">
+            <span>Track<span class="highlight">IT</span></span>
+        </a>
+
+        <div class="nav-buttons">
+
+            <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch theme">
+                &#9788;
+            </button>
+
+            <a href="index.html" class="login-btn">Back to Home</a>
+
+        </div>
+
+    </header>
+
+
+    <!-- Admin Portal -->
+    <main class="dashboard-container">
+
+        <section class="dashboard-welcome">
+
+            <span class="eyebrow">ADMINISTRATION</span>
+
+            <h1>Admin Portal</h1>
+
+            <p>
+                Welcome to the TrackIT administration portal.
+                Manage campus lost and found reports from one place.
+            </p>
+
+        </section>
+
+
+        <!-- Admin Statistics -->
+        <section class="dashboard-stats">
+
+            <div class="dashboard-stat-card">
+                <h2 id="totalReports">0</h2>
+                <p>Total Reports</p>
+            </div>
+
+            <div class="dashboard-stat-card">
+                <h2 id="lostReports">0</h2>
+                <p>Lost Items</p>
+            </div>
+
+            <div class="dashboard-stat-card">
+                <h2 id="foundReports">0</h2>
+                <p>Found Items</p>
+            </div>
+
+        </section>
+
+
+        <!-- Admin Actions -->
+        <section class="dashboard-section">
+
+            <h2>Manage TrackIT</h2>
+
+            <div class="dashboard-actions">
+
+                <a href="my-reports.html" class="dashboard-action-card">
+
+                    <div class="action-icon">📋</div>
+
+                    <h3>View Reports</h3>
+
+                    <p>
+                        View the reports currently available
+                        in the application.
+                    </p>
+
+                    <span>View Reports →</span>
+
+                </a>
+
+
+                <a href="index.html#recent-items" class="dashboard-action-card">
+
+                    <div class="action-icon">🔍</div>
+
+                    <h3>Browse Items</h3>
+
+                    <p>
+                        Explore the recently reported lost
+                        and found items.
+                    </p>
+
+                    <span>Browse Items →</span>
+
+                </a>
+
+
+                <a href="report-lost.html" class="dashboard-action-card">
+
+                    <div class="action-icon">📦</div>
+
+                    <h3>Lost Item Reports</h3>
+
+                    <p>
+                        Open the lost item reporting page.
+                    </p>
+
+                    <span>Open Page →</span>
+
+                </a>
+
+
+                <a href="report-found.html" class="dashboard-action-card">
+
+                    <div class="action-icon">🎒</div>
+
+                    <h3>Found Item Reports</h3>
+
+                    <p>
+                        Open the found item reporting page.
+                    </p>
+
+                    <span>Open Page →</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Admin Notice -->
+        <section class="dashboard-section">
+
+            <div class="dashboard-stat-card">
+
+                <h2>Admin Notice</h2>
+
+                <p>
+                    This portal is currently a frontend layout.
+                    Admin login, report approval, status updates
+                    and database management will be connected
+                    through the backend.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="auth-footer">
+
+        <p>TrackIT | Sai University, Chennai</p>
+
+        <p>© 2026 TrackIT</p>
+
+    </footer>
+
+
+    <script src="js/admin.js"></script>
+    <script src="js/theme.js"></script>
+
+</body>
+
+</html>

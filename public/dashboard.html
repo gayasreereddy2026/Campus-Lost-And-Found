@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | TrackIT</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <a href="index.html" class="brand">
+            <img src="images/saiulogo.png" alt="Sai University Logo">
+            <span>Track<span class="highlight">IT</span></span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="report-lost.html">Report Lost</a>
+            <a href="report-found.html">Report Found</a>
+            <a href="my-reports.html">My Reports</a>
+        </nav>
+
+        <a href="login.html" class="login-btn">Login</a>
+
+    </header>
+
+
+    <!-- Dashboard Heading -->
+    <main class="dashboard-container">
+
+        <section class="dashboard-welcome">
+
+            <span class="eyebrow">STUDENT DASHBOARD</span>
+
+            <h1>Welcome to <span class="highlight">TrackIT</span></h1>
+
+            <p>
+                Manage your lost and found reports and help
+                reconnect students with their belongings.
+            </p>
+
+        </section>
+
+
+        <!-- Dashboard Statistics -->
+        <section class="dashboard-stats">
+
+            <div class="dashboard-stat-card">
+                <h2>0</h2>
+                <p>My Lost Reports</p>
+            </div>
+
+            <div class="dashboard-stat-card">
+                <h2>0</h2>
+                <p>My Found Reports</p>
+            </div>
+
+            <div class="dashboard-stat-card">
+                <h2>0</h2>
+                <p>Items Returned</p>
+            </div>
+
+        </section>
+
+
+        <!-- Main Actions -->
+        <section class="dashboard-section">
+
+            <h2>What would you like to do?</h2>
+
+            <div class="dashboard-actions">
+
+                <a href="report-lost.html" class="dashboard-action-card">
+
+                    <div class="action-icon">🔍</div>
+
+                    <h3>Report Lost Item</h3>
+
+                    <p>
+                        Report an item you have lost on campus
+                        and help others identify it.
+                    </p>
+
+                    <span>Report Now →</span>
+
+                </a>
+
+
+                <a href="report-found.html" class="dashboard-action-card">
+
+                    <div class="action-icon">📦</div>
+
+                    <h3>Report Found Item</h3>
+
+                    <p>
+                        Share details about an item you found
+                        and help its owner recover it.
+                    </p>
+
+                    <span>Report Now →</span>
+
+                </a>
+
+
+                <a href="my-reports.html" class="dashboard-action-card">
+
+                    <div class="action-icon">📋</div>
+
+                    <h3>My Reports</h3>
+
+                    <p>
+                        View and manage the lost and found
+                        reports you have submitted.
+                    </p>
+
+                    <span>View Reports →</span>
+
+                </a>
+
+
+                <a href="index.html#recent-items" class="dashboard-action-card">
+
+                    <div class="action-icon">🔎</div>
+
+                    <h3>Search Items</h3>
+
+                    <p>
+                        Explore recently reported items
+                        from different campus locations.
+                    </p>
+
+                    <span>Explore Items →</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Campus Locations -->
+        <section class="dashboard-section">
+
+            <h2>Campus Locations</h2>
+
+            <p class="dashboard-subtitle">
+                Explore the different locations covered by TrackIT.
+            </p>
+
+            <div class="dashboard-locations">
+
+                <a href="location.html?place=AB1">AB1</a>
+
+                <a href="location.html?place=AB2">AB2</a>
+
+                <a href="location.html?place=Mess">Mess</a>
+
+                <a href="location.html?place=Classroom">Classroom</a>
+
+                <a href="location.html?place=Sports%20Club">Sports Club</a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="auth-footer">
+
+        <p>TrackIT | Sai University, Chennai</p>
+
+        <p>© 2026 TrackIT</p>
+
+    </footer>
+
+
+    <script src="js/dashboard.js"></script>
+    <script src="js/theme.js"></script>
+
+</body>
+
+</html>

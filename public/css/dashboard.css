@@ -1,0 +1,315 @@
+
+/* TrackIT - Dashboard Design */
+
+.dashboard-container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 50px auto;
+}
+
+
+/* Welcome Section */
+
+.dashboard-welcome {
+    padding: 40px;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #211b43, #30205a);
+    border: 1px solid #51417d;
+    margin-bottom: 35px;
+}
+
+.dashboard-welcome h1 {
+    font-size: 36px;
+    margin: 15px 0;
+    color: white;
+}
+
+.dashboard-welcome p {
+    color: #c8c1dd;
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+
+/* Statistics Cards */
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 45px;
+}
+
+.dashboard-stat-card {
+    padding: 25px;
+    background: #17152b;
+    border: 1px solid #393253;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.dashboard-stat-card h2 {
+    color: #c084fc;
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.dashboard-stat-card p {
+    color: #c8c1dd;
+}
+
+
+/* Dashboard Sections */
+
+.dashboard-section {
+    margin-bottom: 45px;
+}
+
+.dashboard-section h2 {
+    color: white;
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.dashboard-subtitle {
+    color: #aaa2c2;
+    margin-top: -12px;
+    margin-bottom: 22px;
+}
+
+
+/* Action Cards */
+
+.dashboard-actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.dashboard-action-card {
+    display: block;
+    padding: 28px;
+    background: #17152b;
+    border: 1px solid #393253;
+    border-radius: 16px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.dashboard-action-card:hover {
+    transform: translateY(-5px);
+    border-color: #a855f7;
+    background: #211b3b;
+}
+
+.action-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.dashboard-action-card h3 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.dashboard-action-card p {
+    color: #aaa2c2;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.dashboard-action-card span {
+    color: #c084fc;
+    font-weight: bold;
+}
+
+
+/* Campus Locations */
+
+.dashboard-locations {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.dashboard-locations a {
+    padding: 22px;
+    text-align: center;
+    color: white;
+    background: #17152b;
+    border: 1px solid #393253;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.dashboard-locations a:hover {
+    border-color: #a855f7;
+    background: #292044;
+}
+
+
+/* Mobile Design */
+
+@media (max-width: 700px) {
+
+    .dashboard-container {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .dashboard-welcome {
+        padding: 25px;
+    }
+
+    .dashboard-welcome h1 {
+        font-size: 28px;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-locations {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* My Reports Page */
+
+.report-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.report-filter {
+    padding: 12px 22px;
+    border: 1px solid #51417d;
+    border-radius: 25px;
+    background: #17152b;
+    color: #d5cce9;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.report-filter:hover,
+.report-filter.active {
+    background: #7135a8;
+    border-color: #a855f7;
+    color: white;
+}
+
+.my-reports-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.my-report-card {
+    padding: 25px;
+    background: #17152b;
+    border: 1px solid #393253;
+    border-radius: 15px;
+}
+
+.my-report-card h3 {
+    color: white;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.my-report-card p {
+    color: #aaa2c2;
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+.report-type,
+.report-status {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin: 0 7px 10px 0;
+    background: #30204a;
+    color: #d8b4fe;
+}
+
+.empty-reports {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 45px 25px;
+    background: #17152b;
+    border: 1px dashed #51417d;
+    border-radius: 15px;
+}
+
+.empty-reports h3 {
+    color: white;
+    margin: 15px 0;
+}
+
+.empty-reports p {
+    color: #aaa2c2;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.empty-reports .auth-submit {
+    display: inline-block;
+    width: auto;
+    margin: 8px;
+    text-decoration: none;
+}
+
+@media (max-width: 700px) {
+
+    .my-reports-list {
+        grid-template-columns: 1fr;
+    }
+
+    .report-filters {
+        gap: 8px;
+    }
+
+    .report-filter {
+        padding: 10px 15px;
+    }
+
+}
+
+/* Campus Location Page */
+
+.location-photo-section {
+    width: 100%;
+    margin: 30px 0 40px;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid #51417d;
+    background: #17152b;
+}
+
+.location-photo-section img {
+    display: block;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+@media (max-width: 700px) {
+
+    .location-photo-section img {
+        height: 250px;
+    }
+
+}
+

@@ -1,0 +1,131 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Location | TrackIT</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <a href="index.html" class="brand">
+            <img src="images/saiulogo.png" alt="Sai University Logo">
+            <span>Track<span class="highlight">IT</span></span>
+        </a>
+
+        <div class="nav-buttons">
+
+            <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch theme">
+                &#9788;
+            </button>
+
+            <a href="index.html" class="login-btn">Back to Home</a>
+
+        </div>
+
+    </header>
+
+
+    <main class="dashboard-container">
+
+        <!-- Location Heading -->
+        <section class="dashboard-welcome">
+
+            <span class="eyebrow">SAI UNIVERSITY CAMPUS</span>
+
+            <h1 id="locationName">Campus Location</h1>
+
+            <p id="locationDescription">
+                Explore lost and found reports from this campus location.
+            </p>
+
+        </section>
+
+
+        <!-- Location Photograph -->
+        <section class="location-photo-section">
+
+            <img
+                id="locationImage"
+                src="images/sai-campus.jpg"
+                alt="Campus Location"
+            >
+
+        </section>
+
+
+        <!-- Location Reports -->
+        <section class="dashboard-section">
+
+            <h2>Items Reported Here</h2>
+
+            <p class="dashboard-subtitle">
+                View lost and found items reported at this location.
+            </p>
+
+            <div id="locationReports" class="my-reports-list">
+
+                <div class="empty-reports">
+                    <div class="action-icon">📍</div>
+
+                    <h3>No Reports Yet</h3>
+
+                    <p>
+                        There are currently no reports for this location.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Report Buttons -->
+        <section class="dashboard-section">
+
+            <h2>Report an Item</h2>
+
+            <div class="dashboard-actions">
+
+                <a href="report-lost.html" class="dashboard-action-card">
+                    <h3>🔍 Lost Something?</h3>
+                    <p>Submit a lost item report.</p>
+                    <span>Report Lost Item →</span>
+                </a>
+
+                <a href="report-found.html" class="dashboard-action-card">
+                    <h3>📦 Found Something?</h3>
+                    <p>Help someone recover their belongings.</p>
+                    <span>Report Found Item →</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="auth-footer">
+        <p>TrackIT | Sai University, Chennai</p>
+        <p>© 2026 TrackIT</p>
+    </footer>
+
+
+    <script src="js/location.js"></script>
+    <script src="js/theme.js"></script>
+
+</body>
+
+</html>

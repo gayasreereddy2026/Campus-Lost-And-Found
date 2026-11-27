@@ -1,0 +1,197 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report Found Item | TrackIT</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <a href="index.html" class="brand">
+            <img src="images/saiulogo.png" alt="Sai University Logo">
+            <span>Track<span class="highlight">IT</span></span>
+        </a>
+
+        <div class="nav-buttons">
+
+            <button id="themeToggle" class="theme-toggle"
+                type="button" aria-label="Switch theme">
+                &#9788;
+            </button>
+
+            <a href="index.html" class="login-btn">Back to Home</a>
+
+        </div>
+
+    </header>
+
+    <!-- Found Item Form -->
+    <main class="auth-container">
+
+        <div class="auth-card">
+
+            <div class="auth-logo">
+                <img src="images/saiulogo.png" alt="Sai University Logo">
+            </div>
+
+            <span class="eyebrow">FOUND SOMETHING?</span>
+
+            <h1>Report Found Item</h1>
+
+            <p class="auth-description">
+                Help someone recover their missing belongings.
+                Share the details of the item you found.
+            </p>
+
+            <form id="foundForm" enctype="multipart/form-data">
+
+                <!-- Item Name -->
+                <div class="form-group">
+                    <label for="itemName">Item Name</label>
+
+                    <input
+                        type="text"
+                        id="itemName"
+                        name="itemName"
+                        placeholder="Example: Water Bottle, ID Card"
+                        required
+                    >
+                </div>
+
+                <!-- Category -->
+                <div class="form-group">
+                    <label for="category">Item Category</label>
+
+                    <select id="category" name="category" required>
+                        <option value="">Select Category</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Documents">Documents</option>
+                        <option value="Accessories">Accessories</option>
+                        <option value="Bags">Bags</option>
+                        <option value="Clothing">Clothing</option>
+                        <option value="Personal Items">Personal Items</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <!-- Description -->
+                <div class="form-group">
+                    <label for="description">Item Description</label>
+
+                    <textarea
+                        id="description"
+                        name="description"
+                        rows="4"
+                        placeholder="Describe the item and its identifying features..."
+                        required
+                    ></textarea>
+                </div>
+
+                <!-- Campus Location -->
+                <div class="form-group">
+                    <label for="location">Found At Location</label>
+
+                    <select id="location" name="location" required>
+                        <option value="">Select Campus Location</option>
+                        <option value="AB1">AB1</option>
+                        <option value="AB2">AB2</option>
+                        <option value="Mess">Mess</option>
+                        <option value="Classroom">Classroom</option>
+                        <option value="Sports Club">Sports Club</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <!-- Date -->
+                <div class="form-group">
+                    <label for="date">Date Found</label>
+
+                    <input
+                        type="date"
+                        id="date"
+                        name="date"
+                        required
+                    >
+                </div>
+
+                <!-- Contact Name -->
+                <div class="form-group">
+                    <label for="contactName">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="contactName"
+                        name="contactName"
+                        placeholder="Enter your name"
+                        required
+                    >
+                </div>
+
+                <!-- Contact Email -->
+                <div class="form-group">
+                    <label for="contactEmail">Contact Email</label>
+
+                    <input
+                        type="email"
+                        id="contactEmail"
+                        name="contactEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <!-- Image -->
+                <div class="form-group">
+                    <label for="itemImage">
+                        Item Photograph (Optional)
+                    </label>
+
+                    <input
+                        type="file"
+                        id="itemImage"
+                        name="itemImage"
+                        accept="image/jpeg,image/png,image/webp"
+                    >
+                </div>
+
+                <!-- Submit -->
+                <button type="submit" class="auth-submit">
+                    Submit Found Report
+                </button>
+
+                <p
+                    id="foundMessage"
+                    class="auth-message"
+                    role="status"
+                ></p>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="auth-footer">
+        <p>Sai University, Chennai</p>
+        <p>© 2026 TrackIT</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/items.js"></script>
+    <script src="js/theme.js"></script>
+
+</body>
+
+</html>

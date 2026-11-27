@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report Lost Item | TrackIT</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="index.html" class="logo">TrackIT</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="report-lost.html">Report Lost</a>
+            <a href="report-found.html">Report Found</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <!-- Lost Item Form -->
+    <main class="auth-container">
+
+        <div class="auth-card">
+
+            <h1>Report a Lost Item</h1>
+
+            <p>
+                Lost something on campus?
+                Submit the details below so it can be found.
+            </p>
+
+            <form id="lostForm" enctype="multipart/form-data">
+
+                <!-- Item Name -->
+                <div class="form-group">
+                    <label for="itemName">Item Name</label>
+                    <input
+                        type="text"
+                        id="itemName"
+                        name="itemName"
+                        placeholder="Enter item name"
+                        required
+                    >
+                </div>
+
+                <!-- Category -->
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category" name="category" required>
+                        <option value="">Select Category</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Books">Books</option>
+                        <option value="ID Cards">ID Cards</option>
+                        <option value="Accessories">Accessories</option>
+                        <option value="Clothing">Clothing</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <!-- Description -->
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <textarea
+                        id="description"
+                        name="description"
+                        placeholder="Describe your lost item"
+                        required
+                    ></textarea>
+                </div>
+
+                <!-- Campus Location Dropdown -->
+                <div class="form-group">
+                    <label for="location">Last Seen Location</label>
+
+                    <select id="location" name="location" required>
+                        <option value="">Select Campus Location</option>
+                        <option value="AB1">AB1</option>
+                        <option value="AB2">AB2</option>
+                        <option value="Mess">Mess</option>
+                        <option value="Classroom">Classroom</option>
+                        <option value="Sports Club">Sports Club</option>
+                    </select>
+                </div>
+
+                <!-- Date -->
+                <div class="form-group">
+                    <label for="date">Date Lost</label>
+                    <input
+                        type="date"
+                        id="date"
+                        name="date"
+                        required
+                    >
+                </div>
+
+                <!-- Contact Name -->
+                <div class="form-group">
+                    <label for="contactName">Contact Name</label>
+                    <input
+                        type="text"
+                        id="contactName"
+                        name="contactName"
+                        placeholder="Enter your name"
+                        required
+                    >
+                </div>
+
+                <!-- Contact Email -->
+                <div class="form-group">
+                    <label for="contactEmail">Contact Email</label>
+                    <input
+                        type="email"
+                        id="contactEmail"
+                        name="contactEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <!-- Image Upload -->
+                <div class="form-group">
+                    <label for="itemImage">
+                        Upload Item Image (Optional)
+                    </label>
+
+                    <input
+                        type="file"
+                        id="itemImage"
+                        name="itemImage"
+                        accept="image/*"
+                    >
+                </div>
+
+                <!-- Submit -->
+                <button type="submit" class="auth-submit">
+                    Submit Lost Report
+                </button>
+
+                <p
+                    id="lostMessage"
+                    class="auth-message"
+                    role="status"
+                ></p>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 TrackIT | Sai University, Chennai</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/theme.js"></script>
+    <script src="js/items.js"></script>
+
+</body>
+</html>
