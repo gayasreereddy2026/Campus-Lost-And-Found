@@ -41,18 +41,42 @@ assetFolders.forEach(function (folder) {
 });
 
 // Frontend pages stored directly in the project root
+
 const pages = {
     "/": "index.html",
     "/index.html": "index.html",
+
     "/admin": "admin.html",
+    "/admin.html": "admin.html",
+
     "/dashboard": "dashboard.html",
+    "/dashboard.html": "dashboard.html",
+
     "/location": "location.html",
+    "/location.html": "location.html",
+
     "/login": "login.html",
+    "/login.html": "login.html",
+
     "/my-reports": "my-reports.html",
+    "/my-reports.html": "my-reports.html",
+
     "/register": "register.html",
+    "/register.html": "register.html",
+
     "/report-found": "report-found.html",
-    "/report-lost": "report-lost.html"
+    "/report-found.html": "report-found.html",
+
+    "/report-lost": "report-lost.html",
+    "/report-lost.html": "report-lost.html"
 };
+
+Object.entries(pages).forEach(function ([route, file]) {
+    app.get(route, function (req, res) {
+        res.sendFile(path.join(__dirname, file));
+    });
+});
+
 
 Object.entries(pages).forEach(function ([route, file]) {
     app.get(route, function (req, res) {
