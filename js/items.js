@@ -1,7 +1,7 @@
 
 // TrackIT - Lost and Found Reports
 
-const API_URL = "http://localhost:5000/api/items";
+const API_URL = "/api/items";
 
 async function submitItemReport(form, status) {
 
