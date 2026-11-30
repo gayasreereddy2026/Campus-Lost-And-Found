@@ -1,16 +1,11 @@
 
-// TrackIT - Authentication Controller
-
 const User = require("../models/User");
 const bcrypt = require("bcryptjs");
 const generateToken = require("../utils/generateToken");
 
-
 // Student Registration
 const registerUser = async (req, res) => {
-
     try {
-
         const {
             name,
             studentId,
@@ -19,7 +14,9 @@ const registerUser = async (req, res) => {
             password
         } = req.body;
 
-        if (!name || !studentId || !email || !department || !password) {
+        const cleanEmail = email?.trim().toLowerCase();
+
+        if (!name || !studentId || !cleanEmail || !department || !password) {
             return res.status(400).json({
                 success: false,
                 message: "Please fill all required fields."
@@ -35,8 +32,8 @@ const registerUser = async (req, res) => {
 
         const existingUser = await User.findOne({
             $or: [
-                { email: email.toLowerCase() },
-                { studentId: studentId }
+                { email: cleanEmail },
+                { studentId: studentId.trim() }
             ]
         });
 
@@ -50,39 +47,37 @@ const registerUser = async (req, res) => {
         const hashedPassword = await bcrypt.hash(password, 10);
 
         const newUser = await User.create({
-            name,
-            studentId,
-            email: email.toLowerCase(),
-            department,
+            name: name.trim(),
+            studentId: studentId.trim(),
+            email: cleanEmail,
+            department: department.trim(),
             password: hashedPassword
         });
 
-        res.status(201).json({
+        return res.status(201).json({
             success: true,
             message: "Registration successful!",
             userId: newUser._id
         });
 
     } catch (error) {
+        console.error("Registration Error:", error);
 
-        res.status(500).json({
+        return res.status(500).json({
             success: false,
             message: "Registration failed."
         });
-
     }
-
 };
-
 
 // Student Login
 const loginUser = async (req, res) => {
-
     try {
-
         const { email, password } = req.body;
 
-        if (!email || !password) {
+        const cleanEmail = email?.trim().toLowerCase();
+
+        if (!cleanEmail || !password) {
             return res.status(400).json({
                 success: false,
                 message: "Please enter email and password."
@@ -90,7 +85,7 @@ const loginUser = async (req, res) => {
         }
 
         const user = await User.findOne({
-            email: email.toLowerCase()
+            email: cleanEmail
         });
 
         if (!user) {
@@ -114,7 +109,7 @@ const loginUser = async (req, res) => {
 
         const token = generateToken(user._id);
 
-        res.status(200).json({
+        return res.status(200).json({
             success: true,
             message: "Login successful!",
             token,
@@ -126,16 +121,14 @@ const loginUser = async (req, res) => {
         });
 
     } catch (error) {
+        console.error("Login Error:", error);
 
-        res.status(500).json({
+        return res.status(500).json({
             success: false,
             message: "Login failed."
         });
-
     }
-
 };
-
 
 module.exports = {
     registerUser,
